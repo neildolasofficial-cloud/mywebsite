@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Happy Birthday ❤️</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <style>
+        body {
+            margin: 0;
+            padding: 0;
+            text-align: center;
+            font-family: Arial, sans-serif;
+            background: linear-gradient(135deg, #ff9a9e, #fad0c4);
+            color: white;
+        }
+
+        h1 {
+            font-size: 40px;
+            margin-top: 30px;
+        }
+
+        p {
+            font-size: 20px;
+            padding: 0 20px;
+        }
+
+        img {
+            width: 250px;
+            border-radius: 15px;
+            margin-top: 20px;
+            box-shadow: 0 10px 20px rgba(0,0,0,0.3);
+        }
+
+        button {
+            margin-top: 20px;
+            padding: 10px 20px;
+            font-size: 18px;
+            border: none;
+            border-radius: 10px;
+            background-color: white;
+            color: #ff4e73;
+            cursor: pointer;
+        }
+
+        button:hover {
+            background-color: #ffe6eb;
+        }
+    </style>
+</head>
+
+<body>
+
+    <h1>🎉 Happy Birthday My Special One 🎂</h1>
+
+    <p>
+        Today is all about you.  
+        May your smile always shine brighter than the candles on your cake ❤️
+    </p>
+
+    <!-- Add your image file name here -->
+    <img src="photo.jpg" alt="Birthday Photo">
+
+    <br>
+
+    <!-- Birthday music -->
+    <audio id="music" src="song.mp3"></audio>
+
+    <br>
+
+    <button onclick="playMusic()">Play Surprise 🎵</button>
+
+    <script>
+        function playMusic() {
+            document.getElementById("music").play();
+        }
+    </script>
+
+</body>
+</html>
